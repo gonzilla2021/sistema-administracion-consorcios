@@ -16,7 +16,7 @@ Sistema web desarrollado para centralizar y optimizar la administración de cons
 |---|---|
 | Buchek, Lautaro | 0587 |
 | Casalderrey, Hernán | 0265 |
-| Castellini, Gonzalo | 4828 |
+| Castellini, Gonzalo | 0577 |
 
 **Tutora:** María Candela Grosso
 
